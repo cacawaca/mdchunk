@@ -1,0 +1,37 @@
+{
+  "name": "mdchunk",
+  "version": "0.1.0",
+  "description": "Splits Markdown for RAG and search: never cuts code blocks or tables, keeps the heading path, and gives exact source offsets.",
+  "type": "module",
+  "bin": {
+    "mdchunk": "bin/mdchunk.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "markdown",
+    "rag",
+    "chunking",
+    "text-splitter",
+    "embeddings",
+    "llm",
+    "ai",
+    "search",
+    "jsonl"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/mdchunk.git"
+  }
+}
